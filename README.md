@@ -79,9 +79,6 @@ Currently: **Part-time Staff Engineer @ Marnsoft** · Based in **Cairo** · Avai
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
----
-
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohammedfathi2100&theme=tokyonight)
 
 ---
 
